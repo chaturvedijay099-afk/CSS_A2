@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    border: 8px solid greenyellow;
+    background-image: url(halooo0.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 30px;
+
+}
+
+.heading1{
+
+    background-color: black;
+    color: white;
+    border-radius: 35px;
+    font-style: italic;
+    /* font-size: xx-large; */
+    border: 7px solid red;
+    
+
+}
+
+.heading1 h1{
+
+    /* padding: 10px; */
+        padding: 15px 50px;
+}
+
+.heading2{
+
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+    font-style: italic;
+    padding: 20px 100px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    border: 7px solid red;
+
+}
+.heading3{
+
+     background-color: black;
+    color: white;
+    border-radius: 50px;
+    font-style: italic;
+    padding: 20px 100px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    border: 7px solid red;
+
+
+}
+
+.heading3 h3{
+
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+
+
+main{
+
+    display: flex;
+    justify-content: left;
+}
+
+.section1{
+
+    /* background-color: rgb(0, 242, 255); */
+    background-color: rgb(145 0 255);
+    padding: 50px;
+    height: 430px;
+    width: 430px;
+    border-radius:50%;
+    border: 7px solid grey;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    align-items: center;
+    /* align-content: center; */
+
+    gap: 20px;
+
+
+}
+
+.section1 p i u{
+    font-size: x-large;
+    font-weight: bold;
+    /* text-align: center; */
+}
+
+.section1 hr{
+    color: yellow;
+    border: none;
+}
+
+.section1 p{
+
+    font-size: x-large;
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: center;
+
+}
+
+
+
+.section2{
+
+
+}
+
+form h1{
+
+    color: red;
+}
+
+.section2 form{
+
+
+    border: 7px dashed red;
+    padding: 50px 50px;
+
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.section2 label{
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+.section3{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.section3 P{
+
+    color: white;
+    text-align: center;
+    padding: 30px 30px;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    font-weight: bold;
+    /* width: 400px; */
+    height: 100px;
+    border-radius: 33px;
+
+    font-style: italic;
+    background-color: black;
+    border: 7px solid red;
+    width: 30vw;
+    height: 12vh ;
+}
+
+
+.section4{
+
+
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+
+    justify-content: space-evenly ;
+    align-items: center;
+    gap: 20px;
+
+
+}
+
+ .card{
+
+    /* border: 7px solid darkgreen; */
+    background-color: aquamarine;
+    border-radius: 20px;
+    padding: 40px 120px;
+    box-shadow: 0px 0px 5px 2px red;
+    
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.card h1{
+    color: darkblue;
+}
+
+ul li{
+    font-size: large;
+    color: darkblue;
+}
